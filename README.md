@@ -6,6 +6,12 @@ A small Java project that shows two ways of managing network devices programmati
 - **RESTCONF**: a Spring Boot application that exposes RESTCONF-style HTTP endpoints using JSON, with data names based on IETF YANG models.
 
 The RESTCONF side serves sample data held in memory. It does not configure a physical router or switch.
+## Demo video
+
+
+https://github.com/user-attachments/assets/9164095f-746e-4f11-afe1-9aec510840ab
+
+
 
 ## Tech stack
 
