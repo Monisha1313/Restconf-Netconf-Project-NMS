@@ -12,6 +12,8 @@ The RESTCONF side serves sample data held in memory. It does not configure a phy
 https://github.com/user-attachments/assets/9164095f-746e-4f11-afe1-9aec510840ab
 
 
+## Documentation
+[NMS_Project_Report_Monisha_S_R23EA103.pdf](https://github.com/user-attachments/files/36321181/NMS_Project_Report_Monisha_S_R23EA103.pdf)
 
 ## Tech stack
 
